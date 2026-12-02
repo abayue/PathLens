@@ -1,0 +1,6 @@
+/out/
+/inputs/
+/.venv*/
+__pycache__/
+*.so
+*.partial

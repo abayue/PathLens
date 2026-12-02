@@ -1,0 +1,20 @@
+{
+  "compressed_event_sha256": "276ffe2b264320f247dba61234af4a56e3dadd684b85b984472d10b2f975ca02",
+  "event_announcements": 6298690,
+  "event_paths": 678553,
+  "event_labeled_leaks": 25102,
+  "window_start_utc": "2020-04-05T13:37:25+00:00",
+  "window_end_utc": "2020-04-05T13:38:25+00:00",
+  "window_announcements": 1180799,
+  "window_labeled_leaks": 539,
+  "window_raw_sha256": "cae970c989d9b82289eab12a1f800ed33c548c0e34612bd8ae5afe0a8e2a3761",
+  "rates": {
+    "typical": 1071,
+    "historical_peak": 66187,
+    "twice_peak": 132374
+  },
+  "runtime_inputs": {
+    "queue_capacity": 65536,
+    "measure_seconds": 60
+  }
+}

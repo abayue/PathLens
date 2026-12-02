@@ -1,0 +1,129 @@
+{
+  "manifest_sha256": "939dda3216efb9e8f89340b8a16973c6c783ccc774d41dc62655e20159c6c2ce",
+  "paper_sha256": "7fd1feea87e1c2b04c66ff4320915442a61159e701f346ad91e48846cdbe800b",
+  "run_environment": {
+    "role": "independent reproduction",
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8255C CPU @ 2.50GHz",
+    "cores": {
+      "2": {
+        "physical_package_id": 0,
+        "core_id": 2
+      },
+      "3": {
+        "physical_package_id": 0,
+        "core_id": 3
+      }
+    },
+    "affinity_count": 96,
+    "cpu_quota": null,
+    "platform": "Linux-5.4.0-126-generic-x86_64-with-glibc2.31",
+    "python": "3.10.22",
+    "compiler": "c++ (Ubuntu 9.4.0-1ubuntu1~20.04.1) 9.4.0",
+    "packages": {
+      "numpy": "1.26.4",
+      "matplotlib": "3.9.0",
+      "scikit-learn": "1.7.2",
+      "pybind11": "3.1.0",
+      "sortedcontainers": "2.4.0"
+    }
+  },
+  "data_source": "four local archives in inputs/.downloads verified before extraction",
+  "quick_mode": {
+    "mode": "quick",
+    "figures": 13,
+    "tables": 3,
+    "table3_values_matching": 75,
+    "figure10_archived_trials": 45,
+    "seconds": 10.46
+  },
+  "experiments": {
+    "E1": {
+      "combinations": 2278,
+      "datasets": 7,
+      "stages": [
+        849,
+        150,
+        50
+      ],
+      "fewer_false_positives": [
+        356,
+        74,
+        0
+      ],
+      "selected_parameters": [
+        0.275,
+        0.25,
+        1.0,
+        1.0,
+        0.75,
+        0.245,
+        0.3,
+        9,
+        0.8
+      ],
+      "tree_nodes": 319,
+      "training_rows": 571992,
+      "training_positives": 59065
+    },
+    "E2": {
+      "stats_sha256": "d4a06166277f89ef20787cbac5f5f76a2754a55ea4c02070cacd00bc64791f55",
+      "rows": 25
+    },
+    "E3": {
+      "validation_rows": 271166,
+      "validation_positives": 6271,
+      "coverage_points": 24,
+      "distributions": 30,
+      "leaf_node": 251,
+      "leaf_score": 0.8506503535279946
+    },
+    "E4": {
+      "stats_sha256": "d4a06166277f89ef20787cbac5f5f76a2754a55ea4c02070cacd00bc64791f55",
+      "rows": 300
+    },
+    "E5": {
+      "stats_sha256": "d4a06166277f89ef20787cbac5f5f76a2754a55ea4c02070cacd00bc64791f55",
+      "rows": 800
+    },
+    "E6": {
+      "stats_sha256": "d4a06166277f89ef20787cbac5f5f76a2754a55ea4c02070cacd00bc64791f55",
+      "rows": 400
+    },
+    "E7": {
+      "trials": 45,
+      "trials_sha256": "e204fc2eb226e6dd56bb2edad105776321d1e666dbe30ac4eb40c6890ba57ac1",
+      "archived_figure": "figures/figure10.pdf",
+      "measured_figure": "e7/figures/figure10.pdf"
+    }
+  },
+  "table3_values_matching": 75,
+  "robustness_per_seed_rows_matching": 1500,
+  "robustness_per_case_rows_matching": 750,
+  "robustness_macro_rows_matching": 150,
+  "controlled_load_completed_utc": "2026-12-02T05:38:21.204705+00:00",
+  "controlled_load_parity_mismatches": 0,
+  "pathlens_new_measurements": {
+    "typical": {
+      "actual_output_per_second_median": 1070.9833333333333,
+      "p95_ms_median": 0.05911925,
+      "cpu_mean_percent_median": 3.9975595859144883,
+      "rss_mean_mib_median": 208.48411016949152,
+      "drop_percent_median": 0.0
+    },
+    "historical_peak": {
+      "actual_output_per_second_median": 66186.7,
+      "p95_ms_median": 0.785087,
+      "cpu_mean_percent_median": 71.81787102833525,
+      "rss_mean_mib_median": 210.41015625,
+      "drop_percent_median": 0.0
+    },
+    "twice_peak": {
+      "actual_output_per_second_median": 100812.6,
+      "p95_ms_median": 688.2879787999999,
+      "cpu_mean_percent_median": 99.9994710134369,
+      "rss_mean_mib_median": 210.48278601694915,
+      "drop_percent_median": 23.017462334160832
+    }
+  },
+  "release_inputs_revalidated_utc": "2026-12-02T06:34:48Z"
+}

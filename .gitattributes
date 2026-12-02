@@ -1,0 +1,7 @@
+* text=auto eol=lf
+data/data-manifest.json -text
+data/stats/** -text -whitespace
+experiments/frozen/** -text -whitespace
+experiments/load/** -text -whitespace
+experiments/pathprob/** -text -whitespace
+*.pdf binary

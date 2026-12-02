@@ -1,0 +1,34 @@
+{
+  "method": "PathLens",
+  "version": "simplified-tuned-20261023",
+  "thresholds": {
+    "initial_threshold": 0.275,
+    "missing_compensation_strength": 0.25,
+    "missing_compensation_cap": 1.0,
+    "compensation_min_known": 1.0,
+    "compensation_known_fraction": 0.75,
+    "direct_threshold": 0.245,
+    "long_direct_threshold": 0.3,
+    "long_min_connections": 9,
+    "keep_tree_threshold": 0.8
+  },
+  "features": [
+    "基础最低分",
+    "连续片段最低分",
+    "连接总数",
+    "已知连接数",
+    "缺失连接数",
+    "最低关系置信度",
+    "平均关系置信度",
+    "低置信度比例",
+    "平均片段风险",
+    "低分片段比例",
+    "可检查片段比例",
+    "整路径顺序分",
+    "最低分出现位置",
+    "首段关系已知",
+    "末段关系已知"
+  ],
+  "title_zh": "PathLens：基于路径特征的准确、低误报BGP路由泄露检测",
+  "title_en": "PathLens: Accurate and Low-FPR BGP Route Leak Detection with Path Features"
+}

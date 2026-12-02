@@ -1,0 +1,16 @@
+Feature group,Path feature,Definition
+Relationship confidence,F01 Minimum relationship confidence,Minimum relationship confidence across known links.
+Relationship confidence,F02 Mean relationship confidence,Mean relationship confidence across known links.
+Relationship confidence,F03 Fraction of low-confidence links,Fraction of known links whose confidence is below a given threshold.
+Path scoring information,F04 Relative position of the minimum path score,"Relative position of the second link in the first pair that attains the minimum path score, when that score is below 1."
+Path scoring information,F05 Minimum path score,Lowest local score among successive known-link pairs encountered during the scan.
+Path scoring information,F06 Minimum AS triplet score,Lowest local score among evaluable triplets.
+Path scoring information,F07 Mean AS triplet violation score,Mean deviation from propagation rules across evaluable triplets.
+Path scoring information,F08 Fraction of low-scoring AS triplets,Fraction of evaluable triplets whose local scores are below a given threshold.
+Path scoring information,F09 Whole-path valley-free score,"Probability that the relationship sequence of known links, in their original path order, complies with propagation rules."
+Missing relationships,F10 Total number of AS links,Total number of links in the original path.
+Missing relationships,F11 Number of links with known relationships,Number of links in the original path whose relationship information is available.
+Missing relationships,F12 Number of links with missing relationships,Number of links in the original path whose relationship information is missing.
+Missing relationships,F13 Fraction of evaluable AS triplets,Fraction of all triplets in the original path for which both link relationships are known.
+Missing relationships,F14 Known relationship on the first link,Whether the first link has a known relationship.
+Missing relationships,F15 Known relationship on the last link,Whether the last link has a known relationship.

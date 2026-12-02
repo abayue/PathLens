@@ -1,0 +1,164 @@
+{
+  "selected_utc": "2026-10-23T05:48:05.304256+00:00",
+  "improved": true,
+  "selected": {
+    "id": "c02261",
+    "params": [
+      0.275,
+      0.25,
+      1.0,
+      1.0,
+      0.75,
+      0.245,
+      0.3,
+      9,
+      0.8
+    ],
+    "metrics": {
+      "june_20250616": {
+        "tp": 31630,
+        "fn": 1277,
+        "fp": 5385,
+        "tn": 264642,
+        "records": 302934,
+        "accuracy": 0.978008411073039,
+        "false_negative_rate": 0.03880633299905795,
+        "false_positive_rate": 0.0199424501994245
+      },
+      "june_20250617": {
+        "tp": 24869,
+        "fn": 1185,
+        "fp": 5111,
+        "tn": 237789,
+        "records": 268954,
+        "accuracy": 0.976590792477524,
+        "false_negative_rate": 0.0454824595071774,
+        "false_positive_rate": 0.021041580897488678
+      },
+      "june_20250618": {
+        "tp": 6270,
+        "fn": 1,
+        "fp": 6786,
+        "tn": 258109,
+        "records": 271166,
+        "accuracy": 0.9749710509429649,
+        "false_negative_rate": 0.00015946420028703555,
+        "false_positive_rate": 0.025617697578285737
+      },
+      "upx2025_fixed": {
+        "tp": 148,
+        "fn": 0,
+        "confirmed_positive": 148,
+        "false_negative_rate": 0.0,
+        "label_scope": "Confirmed positives only; remaining event announcements are not assumed normal"
+      },
+      "upx2025_pre_event": {
+        "tp": 1,
+        "fn": 147,
+        "confirmed_positive": 148,
+        "false_negative_rate": 0.9932432432432432,
+        "label_scope": "Confirmed positives only; remaining event announcements are not assumed normal"
+      },
+      "vox2025_fixed": {
+        "tp": 4,
+        "fn": 524,
+        "confirmed_positive": 528,
+        "false_negative_rate": 0.9924242424242424,
+        "label_scope": "Confirmed positives only; remaining event announcements are not assumed normal"
+      },
+      "vox2025_pre_event": {
+        "tp": 3,
+        "fn": 525,
+        "confirmed_positive": 528,
+        "false_negative_rate": 0.9943181818181818,
+        "label_scope": "Confirmed positives only; remaining event announcements are not assumed normal"
+      }
+    },
+    "feasible": true,
+    "mean_june_fpr": 0.022200576225066302,
+    "changed_parameters": 4,
+    "normalized_distance": 0.5566043569187611
+  },
+  "baseline": {
+    "june_20250616": {
+      "tp": 31599,
+      "fn": 1308,
+      "fp": 5676,
+      "tn": 264351,
+      "records": 302934,
+      "accuracy": 0.9769454732714057,
+      "false_negative_rate": 0.039748381803263746,
+      "false_positive_rate": 0.021020120210201203
+    },
+    "june_20250617": {
+      "tp": 24835,
+      "fn": 1219,
+      "fp": 5392,
+      "tn": 237508,
+      "records": 268954,
+      "accuracy": 0.9754195884798144,
+      "false_negative_rate": 0.04678744146772089,
+      "false_positive_rate": 0.022198435570193496
+    },
+    "june_20250618": {
+      "tp": 6270,
+      "fn": 1,
+      "fp": 7151,
+      "tn": 257744,
+      "records": 271166,
+      "accuracy": 0.9736250119852784,
+      "false_negative_rate": 0.00015946420028703555,
+      "false_positive_rate": 0.026995602030993413
+    },
+    "upx2025_fixed": {
+      "tp": 148,
+      "fn": 0,
+      "confirmed_positive": 148,
+      "false_negative_rate": 0.0,
+      "label_scope": "Confirmed positives only; remaining event announcements are not assumed normal"
+    },
+    "upx2025_pre_event": {
+      "tp": 1,
+      "fn": 147,
+      "confirmed_positive": 148,
+      "false_negative_rate": 0.9932432432432432,
+      "label_scope": "Confirmed positives only; remaining event announcements are not assumed normal"
+    },
+    "vox2025_fixed": {
+      "tp": 4,
+      "fn": 524,
+      "confirmed_positive": 528,
+      "false_negative_rate": 0.9924242424242424,
+      "label_scope": "Confirmed positives only; remaining event announcements are not assumed normal"
+    },
+    "vox2025_pre_event": {
+      "tp": 3,
+      "fn": 525,
+      "confirmed_positive": 528,
+      "false_negative_rate": 0.9943181818181818,
+      "label_scope": "Confirmed positives only; remaining event announcements are not assumed normal"
+    }
+  },
+  "total_candidates": 2278,
+  "feasible_candidates": 50,
+  "changed": {
+    "initial_threshold": {
+      "before": 0.3,
+      "after": 0.275
+    },
+    "direct_threshold": {
+      "before": 0.25,
+      "after": 0.245
+    },
+    "long_min_connections": {
+      "before": 8,
+      "after": 9
+    },
+    "keep_tree_threshold": {
+      "before": 0.9934439212268852,
+      "after": 0.8
+    }
+  },
+  "selected_config_sha256": "f1efdd8e3f9a1043d017c2904a3bd3ab8f00c8248824e82bd07170d5fb5827b2",
+  "chosen_without_test_access": true
+}

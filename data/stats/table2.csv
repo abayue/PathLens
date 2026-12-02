@@ -1,0 +1,13 @@
+Stage,Dataset,BGP observation window (UTC),Dataset size,Labeled leaks,No leak label,Purpose
+Relationship probability inference,Main relationship table RIB_Year subset,2025-06-01 to 2025-06-05 (RIB),"50,389,943 unique paths",Leak labels not required,,Infer the main probabilistic AS relationship table
+Relationship probability inference,Supplemental relationship table Pre-event UPX observations,2025-02-10 16:00 (RIB) 18:00--18:04:59,"2,259,714 unique paths",Leak labels not required,,Infer the supplemental UPX relationship table
+Relationship probability inference,Supplemental relationship table Pre-event AS7713 observations,2026-04-06 00:00 (RIB) 00:00--00:04:59,"2,273,268 unique paths",Leak labels not required,,Infer the supplemental AS7713 relationship table
+Feature tree training,Main training set BGP update records,2025-06-16 2025-06-17,"571,888 records","58,961","512,927",Compute features with the main relationship table and train the feature tree
+Feature tree training,Supplemental training set UPX leak records,2025-02-11 18:16--18:35,104 records,104,0,"Compute features for two groups of 52 records using the main and supplemental UPX tables, respectively, and train the same feature tree"
+Detection threshold selection,Validation set BGP update records,2025-06-18,"271,166 records","6,271","264,895",Analyze feature distributions and compare parameter combinations to select thresholds
+Detection threshold selection,Supplemental checks UPX and Voxility,UPX 2025-02-11 18:16--18:35 Voxility 2025-04-01 07:35--07:55,676 records,UPX 148 Voxility 528,0,Support detection threshold selection
+Event testing,DQE/Verizon,2019-06-24 10:30--10:55,"122,288","9,719","1,665,129",Detect and evaluate leaks using the main relationship table
+Event testing,Newreal,2020-03-31 17:10--17:40,"281,667","37,449","3,770,154",Detect and evaluate leaks using the main relationship table
+Event testing,Viettel,2020-04-05 13:00--13:40,"678,553","25,102","6,273,588",Detect and evaluate leaks using the main relationship table
+Event testing,Uztelecom,2024-09-26 06:25--06:50,"222,408",93,"1,948,468",Detect and evaluate leaks using the main relationship table
+Event testing,AS7713,2026-04-07 18:15--18:35,"379,174",25,"3,675,241",Detect and evaluate leaks using the supplemental AS7713 relationship table

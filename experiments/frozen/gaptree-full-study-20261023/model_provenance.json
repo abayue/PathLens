@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-22T15:45:59.795209+00:00",
+  "protocol_sha256": "720ff6572eba5ad1a324c2e424a7bfafbfe7e135d44a4d6983dd8698613ff267",
+  "training_inputs": {
+    "/root/autodl-tmp/pathprob-n10-recall-20261020/data/june_20250616.npz": "148a336a946bfb4c2907e11d8be05ef03b531214d9f84f49edf4d524d990fc29",
+    "/root/autodl-tmp/pathprob-n10-recall-20261020/data/june_20250617.npz": "ba1d94a823421f9a93a4084b32ab7917e0b21a33997814e76d0cacf037e797dd",
+    "/root/autodl-tmp/pathprob-n10-recall-20261020/data/upx2025_fixed.npz": "f2a080528e6b1522dc979d4c670aeb37311dcc54f5cae050e1b2877a9ae6b9ae",
+    "/root/autodl-tmp/pathprob-n10-recall-20261020/data/upx2025_pre_event.npz": "85c667beb41ca45d719f7534eee42fbe6f820890d263f87770ff06aba23ddb00"
+  },
+  "training_rows": 571992,
+  "positive_rows": 59065,
+  "fixed_tree_gates": [
+    0.9934439212268852,
+    0.8565523768637952
+  ],
+  "test_opened": false,
+  "threshold_reselection": false
+}

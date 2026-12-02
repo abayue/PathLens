@@ -1,0 +1,30 @@
+{
+  "leaf": 251,
+  "score": 0.8506503535279946,
+  "conditions": [
+    {
+      "node": 0,
+      "feature": 1,
+      "threshold": 0.25400200486183167,
+      "operator": ">"
+    },
+    {
+      "node": 176,
+      "feature": 12,
+      "threshold": 0.7888889014720917,
+      "operator": "≤"
+    },
+    {
+      "node": 177,
+      "feature": 4,
+      "threshold": 1.5,
+      "operator": ">"
+    },
+    {
+      "node": 245,
+      "feature": 10,
+      "threshold": 0.5857143104076385,
+      "operator": ">"
+    }
+  ]
+}

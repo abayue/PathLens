@@ -1,0 +1,6 @@
+﻿method,dqe_verizon_20190624:accuracy,dqe_verizon_20190624:false_positive_rate,dqe_verizon_20190624:false_negative_rate,newreal_20200331:accuracy,newreal_20200331:false_positive_rate,newreal_20200331:false_negative_rate,viettel_20200405:accuracy,viettel_20200405:false_positive_rate,viettel_20200405:false_negative_rate,uztelecom_20240926:accuracy,uztelecom_20240926:false_positive_rate,uztelecom_20240926:false_negative_rate,as7713_20260407:accuracy,as7713_20260407:false_positive_rate,as7713_20260407:false_negative_rate
+PathLens,88.18%,11.89%,0.00%,96.42%,3.61%,0.00%,94.90%,5.04%,19.62%,96.50%,3.50%,0.00%,92.76%,7.24%,28.00%
+PathProb,84.81%,15.28%,0.00%,88.55%,11.56%,0.00%,90.31%,9.65%,19.61%,93.91%,6.09%,0.00%,90.21%,9.79%,28.00%
+AS-Rank,75.05%,25.10%,0.00%,78.44%,21.77%,0.00%,75.67%,24.12%,76.34%,57.22%,42.78%,0.00%,72.37%,27.63%,96.00%
+ProbLink,82.07%,18.03%,0.00%,75.91%,24.33%,0.00%,80.93%,18.86%,72.10%,55.24%,44.76%,0.00%,69.16%,30.84%,84.00%
+TopoScope,81.15%,18.96%,0.00%,76.33%,23.90%,0.00%,75.35%,24.47%,68.89%,60.06%,39.94%,0.00%,75.36%,24.64%,96.00%

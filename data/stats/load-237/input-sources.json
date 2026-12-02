@@ -1,0 +1,181 @@
+{
+  "event": "viettel_20200405",
+  "source_archives": [
+    {
+      "collector": "rrc00",
+      "name": "rrc00-updates.20200405.1300.gz",
+      "expected_start": 1586091600,
+      "url": "https://data.ris.ripe.net/rrc00/2020.04/updates.20200405.1300.gz",
+      "sha256": "850400e7ed69c165c40ec6ae19de7da743274ef674e01632f29af97fbbbe5bc1",
+      "bytes": 4173505,
+      "mrt_records": 162870,
+      "min_timestamp": 1586091600,
+      "max_timestamp": 1586091899
+    },
+    {
+      "collector": "rrc00",
+      "name": "rrc00-updates.20200405.1305.gz",
+      "expected_start": 1586091900,
+      "url": "https://data.ris.ripe.net/rrc00/2020.04/updates.20200405.1305.gz",
+      "sha256": "afa75bff0bacb84835d3f6d5cf1b01da6f1ea68bd46eb6552913813e67768d8d",
+      "bytes": 4163865,
+      "mrt_records": 132963,
+      "min_timestamp": 1586091900,
+      "max_timestamp": 1586092199
+    },
+    {
+      "collector": "rrc00",
+      "name": "rrc00-updates.20200405.1315.gz",
+      "expected_start": 1586092500,
+      "url": "https://data.ris.ripe.net/rrc00/2020.04/updates.20200405.1315.gz",
+      "sha256": "34033bb5d06a9a2c7683a03a1542612e3d15e65b87df615749439e9006e7b3a5",
+      "bytes": 4301539,
+      "mrt_records": 173053,
+      "min_timestamp": 1586092500,
+      "max_timestamp": 1586092799
+    },
+    {
+      "collector": "rrc00",
+      "name": "rrc00-updates.20200405.1310.gz",
+      "expected_start": 1586092200,
+      "url": "https://data.ris.ripe.net/rrc00/2020.04/updates.20200405.1310.gz",
+      "sha256": "05d583d2f1898767cdcc2ffe2446b8b1b8445440f7f9947787820dd39fb759ba",
+      "bytes": 4970164,
+      "mrt_records": 191095,
+      "min_timestamp": 1586092200,
+      "max_timestamp": 1586092499
+    },
+    {
+      "collector": "rrc00",
+      "name": "rrc00-updates.20200405.1330.gz",
+      "expected_start": 1586093400,
+      "url": "https://data.ris.ripe.net/rrc00/2020.04/updates.20200405.1330.gz",
+      "sha256": "1d132944d9dbc9dab064699e171ce1f88472ad74a2f263febaa41275f294ffba",
+      "bytes": 3749523,
+      "mrt_records": 154749,
+      "min_timestamp": 1586093400,
+      "max_timestamp": 1586093699
+    },
+    {
+      "collector": "rrc00",
+      "name": "rrc00-updates.20200405.1320.gz",
+      "expected_start": 1586092800,
+      "url": "https://data.ris.ripe.net/rrc00/2020.04/updates.20200405.1320.gz",
+      "sha256": "10c89f41b04a1fd03d74531597aef7808f8d434425739a259e1ef5d6937e604b",
+      "bytes": 4374793,
+      "mrt_records": 169816,
+      "min_timestamp": 1586092800,
+      "max_timestamp": 1586093099
+    },
+    {
+      "collector": "rrc10",
+      "name": "rrc10-updates.20200405.1300.gz",
+      "expected_start": 1586091600,
+      "url": "https://data.ris.ripe.net/rrc10/2020.04/updates.20200405.1300.gz",
+      "sha256": "1cb8455bf6f2c319fa16df06cc877b7a4b0c4b221a9a35aab965ff584d5417cc",
+      "bytes": 605741,
+      "mrt_records": 24940,
+      "min_timestamp": 1586091600,
+      "max_timestamp": 1586091899
+    },
+    {
+      "collector": "rrc10",
+      "name": "rrc10-updates.20200405.1305.gz",
+      "expected_start": 1586091900,
+      "url": "https://data.ris.ripe.net/rrc10/2020.04/updates.20200405.1305.gz",
+      "sha256": "70377133ff99f02313a732b866a7444496e1dae4e3346db5ac296d6736df71b6",
+      "bytes": 480723,
+      "mrt_records": 20720,
+      "min_timestamp": 1586091900,
+      "max_timestamp": 1586092199
+    },
+    {
+      "collector": "rrc10",
+      "name": "rrc10-updates.20200405.1310.gz",
+      "expected_start": 1586092200,
+      "url": "https://data.ris.ripe.net/rrc10/2020.04/updates.20200405.1310.gz",
+      "sha256": "9060ae31a0577037658112292c05ff877261599d9b93c07c539633d32e3f56d2",
+      "bytes": 574570,
+      "mrt_records": 25362,
+      "min_timestamp": 1586092200,
+      "max_timestamp": 1586092499
+    },
+    {
+      "collector": "rrc10",
+      "name": "rrc10-updates.20200405.1315.gz",
+      "expected_start": 1586092500,
+      "url": "https://data.ris.ripe.net/rrc10/2020.04/updates.20200405.1315.gz",
+      "sha256": "2cbe37824ce61e68726312d1291f57050ef21fad99e52a5e4b201422bb954dc7",
+      "bytes": 757653,
+      "mrt_records": 34427,
+      "min_timestamp": 1586092500,
+      "max_timestamp": 1586092799
+    },
+    {
+      "collector": "rrc10",
+      "name": "rrc10-updates.20200405.1320.gz",
+      "expected_start": 1586092800,
+      "url": "https://data.ris.ripe.net/rrc10/2020.04/updates.20200405.1320.gz",
+      "sha256": "f50a0575e7600bf3833bf43cedf5dff5a1f0e34b84e8ce1d9df8537bedaf35fb",
+      "bytes": 551816,
+      "mrt_records": 24725,
+      "min_timestamp": 1586092800,
+      "max_timestamp": 1586093099
+    },
+    {
+      "collector": "rrc10",
+      "name": "rrc10-updates.20200405.1325.gz",
+      "expected_start": 1586093100,
+      "url": "https://data.ris.ripe.net/rrc10/2020.04/updates.20200405.1325.gz",
+      "sha256": "315f6159f16e4deb488859a401e44715c948441822713dd821b4a8beebd2b428",
+      "bytes": 465627,
+      "mrt_records": 21122,
+      "min_timestamp": 1586093100,
+      "max_timestamp": 1586093399
+    },
+    {
+      "collector": "rrc10",
+      "name": "rrc10-updates.20200405.1330.gz",
+      "expected_start": 1586093400,
+      "url": "https://data.ris.ripe.net/rrc10/2020.04/updates.20200405.1330.gz",
+      "sha256": "f823ec70db37c48335543ba8cca80f3c2d5da08abfd44eade6639045d1d4fab0",
+      "bytes": 574014,
+      "mrt_records": 25782,
+      "min_timestamp": 1586093400,
+      "max_timestamp": 1586093699
+    },
+    {
+      "collector": "rrc10",
+      "name": "rrc10-updates.20200405.1335.gz",
+      "expected_start": 1586093700,
+      "url": "https://data.ris.ripe.net/rrc10/2020.04/updates.20200405.1335.gz",
+      "sha256": "7e6e51e0cfc15bf915273853a24d2b403e39f8f29b962a1b76f5f59cef7ed7be",
+      "bytes": 681441,
+      "mrt_records": 30857,
+      "min_timestamp": 1586093700,
+      "max_timestamp": 1586093999
+    },
+    {
+      "collector": "rrc00",
+      "name": "rrc00-updates.20200405.1325.gz",
+      "expected_start": 1586093100,
+      "url": "https://data.ris.ripe.net/rrc00/2020.04/updates.20200405.1325.gz",
+      "sha256": "d7ccdc4176f7ab8cdb6be771e3c05578f1a4fde8ffd3abb37b2d322ab0f092a5",
+      "bytes": 8122730,
+      "mrt_records": 255075,
+      "min_timestamp": 1586093100,
+      "max_timestamp": 1586093399
+    },
+    {
+      "collector": "rrc00",
+      "name": "rrc00-updates.20200405.1335.gz",
+      "expected_start": 1586093700,
+      "url": "https://data.ris.ripe.net/rrc00/2020.04/updates.20200405.1335.gz",
+      "sha256": "682017279f8518a6304d4e0a03a299061d60ea484bd421f5a578a023e0078a2d",
+      "bytes": 19026672,
+      "mrt_records": 539709,
+      "min_timestamp": 1586093700,
+      "max_timestamp": 1586093999
+    }
+  ]
+}
